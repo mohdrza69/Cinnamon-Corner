@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinnamon Corner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Playfair+Display:ital@1&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header class="site-header">
+        <h1>Cinnamon Corner</h1>
+        <p class="tagline">Fresh brews, sweet treats, good vibes</p>
+    </header>
+
+
+    <section class="controls">
+
+
+        <input type="text" id="searchInput" class="search-input" placeholder="Search dishes...">
+
+
+        <div class="category-filters" id="categoryFilters">
+            <button class="filter-btn active" data-category="All">All</button>
+            <button class="filter-btn" data-category="Coffee">Coffee</button>
+            <button class="filter-btn" data-category="Snacks">Snacks</button>
+            <button class="filter-btn" data-category="Desserts">Desserts</button>
+            <button class="filter-btn" data-category="Beverages">Beverages</button>
+        </div>
+
+
+        <div class="veg-filter" id="vegFilter">
+            <button class="veg-btn active" data-veg="all">All</button>
+            <button class="veg-btn" data-veg="veg">🟢 Veg</button>
+            <button class="veg-btn" data-veg="non-veg">🔴 Non-Veg</button>
+        </div>
+
+
+        <select id="sortPrice" class="sort-select">
+            <option value="default">Sort by Price</option>
+            <option value="low-high">Price: Low to High</option>
+            <option value="high-low">Price: High to Low</option>
+        </select>
+
+
+        <button id="favToggle" class="fav-toggle-btn">🤍 Show Favorites</button>
+
+    </section>
+
+
+    <main class="menu-grid" id="menuGrid">
+
+    </main>
+
+
+    <p id="noResults" class="no-results hidden">No dishes match your search/filters.</p>
+
+    <div class="cart-bar" id="cartBar">
+        <span class="cart-count"><span id="cartcount">0</span>item(s)</span>
+        <span class="cart-total">Rs.<span id="cart-total"></span></span>
+        <button class="view-cart-btn" id="viewCartBtn">View Order →</button>
+    </div>
+
+    <dialog class="cart-dialog" id="cartDialog" aria-labelledby="cartTitle">
+        <div class="cart-dialog-header">
+            <h2 id="cartTitle">Your Order</h2>
+            <button class="close-cart-btn" id="closeCartBtn" aria-label="Close order">×</button>
+        </div>
+        <div id="cartItems" class="cart-items"></div>
+        <div class="cart-dialog-total">Total <strong>₹<span id="dialogCartTotal">0</span></strong></div>
+        <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+    </dialog>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
+ 
