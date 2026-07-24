@@ -216,7 +216,7 @@ body {
 .price {
   font-family: var(--font-body);
   font-weight: 700;
-  font-size: 15px;
+  font-size: 17px, bold;
   color: var(--espresso);
 }
 .price::before { content: "₹"; opacity: 0.55; margin-right: 1px; }
